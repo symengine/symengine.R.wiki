@@ -1,4 +1,5 @@
 ## For VecBasic
 
-* `unique` for VecBasic
-* `%in%` and `match` for VecBasic
+* `unique`
+* `%in%` and `match`
+* `==` and `!=`
