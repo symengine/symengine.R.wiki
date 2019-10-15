@@ -20,3 +20,5 @@
 - R package [`Ryacas`](https://cran.r-project.org/web/packages/Ryacas/index.html)
   provides an interface to the 'Yacas' computer algebra system.
   It is easier to install compared to `rSymPy`.
+
+- R package [`mosaicCalc`](https://github.com/ProjectMOSAIC/mosaicCalc) for differentiation and integration in R.
